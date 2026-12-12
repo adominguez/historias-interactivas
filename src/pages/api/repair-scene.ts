@@ -34,7 +34,7 @@ const repairSceneText = async ({ text, characterNames, age }: { text: string, ch
     attempts += 1;
     try {
       const result = await generateObject({
-        model: openai('gpt-5-nano'),
+        model: openai('gpt-6-luna'),
         maxOutputTokens: 4000,
         providerOptions: {
           openai: {

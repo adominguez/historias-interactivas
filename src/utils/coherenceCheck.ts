@@ -19,7 +19,7 @@ const openai = createOpenAI({
 // datos) — de ahí que viva aquí y no dentro de ninguno de los dos.
 export const checkStoryCoherence = async (input: CoherenceStoryInput) => {
   const { object } = await generateObject({
-    model: openai('gpt-5-nano'),
+    model: openai('gpt-6-luna'),
     maxOutputTokens: 3000,
     providerOptions: {
       openai: {

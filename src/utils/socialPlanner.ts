@@ -134,10 +134,10 @@ export async function generateWeekPlan(weekStart: string) {
     candidates,
   });
 
-  // gpt-5-mini y no nano (el de los textos diarios): es una sola llamada a
+  // gpt-6.1-terra en vez de gpt-6-luna (el de los textos diarios): es una sola llamada a
   // la semana, y de ella depende todo lo que se publica esos siete días.
   const { object } = await generateObject({
-    model: openai("gpt-5-mini"),
+    model: openai("gpt-6.1-terra"),
     maxOutputTokens: 12000,
     providerOptions: { openai: { reasoningEffort: "low" } },
     prompt,

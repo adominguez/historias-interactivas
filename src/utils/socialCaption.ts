@@ -15,7 +15,7 @@ const openai = createOpenAI({
 // publicación.
 export const generateSocialCaption = async (input: SocialCaptionPromptInput) => {
   const { object } = await generateObject({
-    model: openai('gpt-5-nano'),
+    model: openai('gpt-6-luna'),
     maxOutputTokens: 2000,
     providerOptions: {
       openai: {

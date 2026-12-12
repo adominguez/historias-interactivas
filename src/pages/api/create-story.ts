@@ -91,7 +91,7 @@ const buildWriterSystemPrompt = (age: string) => {
 const generateBlueprint = async ({ scenario, characterOptions, category, age }: { scenario: string, characterOptions: string[], category: string, age: string }) => {
   console.log('Generando esqueleto del cuento...');
   const result = await generateObject({
-    model: openai('gpt-5-nano'),
+    model: openai('gpt-6-luna'),
     maxOutputTokens: 8000,
     providerOptions: {
       openai: {
@@ -112,7 +112,7 @@ const generateBlueprint = async ({ scenario, characterOptions, category, age }: 
 const generateSceneContent = async ({ age, history, summary, isEnding, isRoot, characters }: { age: string, history: string[], summary: string, isEnding: boolean, isRoot: boolean, characters: { name: string, description: string }[] }) => {
   const schema = isRoot ? storyContentSchema : sceneContentSchema;
   const result = await generateObject({
-    model: openai('gpt-5-nano'),
+    model: openai('gpt-6-luna'),
     maxOutputTokens: 4000,
     providerOptions: {
       openai: {

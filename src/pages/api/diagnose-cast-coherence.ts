@@ -57,7 +57,7 @@ export async function GET(request: Request) {
   }
 
   const { object } = await generateObject({
-    model: openai('gpt-5-nano'),
+    model: openai('gpt-6-luna'),
     maxOutputTokens: 1500,
     providerOptions: {
       openai: {
